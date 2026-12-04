@@ -1,0 +1,1 @@
+Zet hier com.tesla.3p.public-key.pem (te downloaden in de app: Instellingen > Tesla).
